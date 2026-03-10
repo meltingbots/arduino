@@ -1,0 +1,17 @@
+[
+  {
+    "label": "Arduino: build",
+    "command": "arduino-cli compile --fqbn arduino:avr:uno $ZED_FILE",
+    "use_new_terminal": false
+  },
+  {
+    "label": "Arduino: load",
+    "command": "arduino-cli upload -p /dev/ttyACM0 --fqbn arduino:avr:uno $ZED_FILE",
+    "use_new_terminal": false
+  },
+  {
+    "label": "Arduino: build/load",
+    "command": "arduino-cli compile --fqbn arduino:avr:uno $ZED_FILE && arduino-cli upload -p /dev/ttyACM0 --fqbn arduino:avr:uno $ZED_FILE",
+    "use_new_terminal": false
+  }
+]

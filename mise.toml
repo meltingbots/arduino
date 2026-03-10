@@ -1,0 +1,3 @@
+[tools]
+arduino-cli = "latest"
+python = "3.12"
